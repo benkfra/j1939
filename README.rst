@@ -28,6 +28,7 @@ At the time of writing the supported interfaces are
 
 * CAN over Serial
 * CAN over Serial / SLCAN
+* CSS Electronics CANsub (python-can-cansub plugin)
 * IXXAT Virtual CAN Interface
 * Kvaser’s CANLIB
 * NEOVI Interface
